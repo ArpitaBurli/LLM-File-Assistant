@@ -1,0 +1,5 @@
+Name: Sneha
+Role: Full Stack Developer
+Experience: 6 years
+Skills: JavaScript, React, Node.js, Python
+Database: MongoDB, PostgreSQL

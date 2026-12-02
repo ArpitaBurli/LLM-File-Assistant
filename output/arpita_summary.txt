@@ -1,0 +1,2 @@
+Professional Summary:
+Arpita is a Java Backend Developer with 6.8 years of experience. She specializes in designing and developing scalable microservices and REST APIs using Spring Boot. Her expertise spans Oracle and MySQL databases, enabling her to build robust, high-performance backend solutions tailored to modern web applications.

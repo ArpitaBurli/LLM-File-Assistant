@@ -1,0 +1,5 @@
+Name: John
+Role: Python Developer
+Experience: 4 years
+Skills: Python, Django, FastAPI, REST APIs
+Database: PostgreSQL, MySQL

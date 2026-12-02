@@ -1,0 +1,5 @@
+Name: Arpita
+Role: Java Backend Developer
+Experience: 6.8 years
+Skills: Java, Spring Boot, Microservices, REST APIs
+Database: Oracle, MySQL

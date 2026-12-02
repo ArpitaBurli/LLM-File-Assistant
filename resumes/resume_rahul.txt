@@ -1,0 +1,5 @@
+Name: Rahul
+Role: Data Analyst
+Experience: 3 years
+Skills: Python, SQL, Power BI, Excel
+Database: MySQL
